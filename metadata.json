@@ -1,0 +1,10 @@
+{
+  "name": "Sheru AI - Android Voice Assistant",
+  "description": "A futuristic Android AI voice assistant named Sheru AI with purple and blue glowing animations, real-time voice, transcripts, history, and settings.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
